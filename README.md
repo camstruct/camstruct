@@ -2,7 +2,7 @@
 
 I work in product security, and I build tools that find, reproduce and patch vulnerabilities in C and C++ code.
 
-My main project, **nGnomes**, uses LLM agents to hunt for bugs, then proves each one with a sanitizer-backed reproducer before writing a fix. The repository is private for now, but I'm still using it to find and report issues in open-source projects. Everything that has been fixed or disclosed so far is listed below.
+My main project, **nGnomes**, uses LLM agents to hunt for bugs, then proves each one with a sanitizer-backed reproducer before writing a fix. The repository is private for the time being, but I'm still using it to find and report issues in open-source projects. Everything that has been fixed or disclosed so far is listed below.
 
 #### CVEs
 
